@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mediawiki>
+  <page>
+    <title>MongoDB Basics</title>
+    <revision>
+      <text>MongoDB is a document database used for modern application development.</text>
+    </revision>
+  </page>
+  <page>
+    <title>API Design Principles</title>
+    <revision>
+      <text>Good API design emphasizes consistency, clear naming, and error handling.</text>
+    </revision>
+  </page>
+  <page>
+    <title>Distributed Systems Overview</title>
+    <revision>
+      <text>Distributed systems require fault tolerance, observability, and scalability.</text>
+    </revision>
+  </page>
+  <page>
+    <title>Concurrency Control</title>
+    <revision>
+      <text>Optimistic concurrency control avoids locks and prevents lost updates.</text>
+    </revision>
+  </page>
+  <page>
+    <title>Search Engines and Relevance</title>
+    <revision>
+      <text>Text search ranks results by relevance score and query matching quality.</text>
+    </revision>
+  </page>
+  <page>
+    <title>NoSQL Data Modeling</title>
+    <revision>
+      <text>NoSQL data models denormalize data for read efficiency and scale.</text>
+    </revision>
+  </page>
+  <page>
+    <title>Content Versioning</title>
+    <revision>
+      <text>Version histories help users audit changes and restore prior content.</text>
+    </revision>
+  </page>
+  <page>
+    <title>Tag Taxonomy</title>
+    <revision>
+      <text>Tag taxonomies improve discoverability and topic clustering.</text>
+    </revision>
+  </page>
+  <page>
+    <title>MongoDB Aggregations</title>
+    <revision>
+      <text>Aggregation pipelines transform and analyze data in multiple stages.</text>
+    </revision>
+  </page>
+  <page>
+    <title>Wiki Collaboration Patterns</title>
+    <revision>
+      <text>Collaborative editing systems require conflict handling and revision tracking.</text>
+    </revision>
+  </page>
+</mediawiki>
